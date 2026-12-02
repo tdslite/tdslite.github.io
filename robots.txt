@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tdslite.github.io/tdslite/latest/sitemap.xml
